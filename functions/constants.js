@@ -25,8 +25,8 @@ export const SCHEMA_VERSION = 'v13';
 export const PREVIOUS_SCHEMA_VERSION = 'v12';
 
 // 首页 HTML 缓存版本 - 修改此值会强制刷新首页缓存
-// v42：TTL 从 30 天缩短到 6 小时。缓存键还带 D1 generation，数据写入后轮换。
-export const HOME_CACHE_VERSION = 'v42';
+// v50：背景虚化由程度直接控制，0 表示关闭。
+export const HOME_CACHE_VERSION = 'v50';
 
 // 首页 HTML 缓存与 dirty 标记 TTL（6 小时）
 //
